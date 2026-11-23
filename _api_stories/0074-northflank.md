@@ -1,7 +1,8 @@
 ---
-title: The future of the AI-native internal developer platform & the AI SDLC
-link: https://northflank.com/blog/ai-sdlc
-published: '2026-08-14'
+title: How to replace a DIY internal developer platform without disrupting software
+  delivery
+link: https://northflank.com/blog/replace-diy-internal-developer-platform
+published: '2026-09-01'
 provider: northflank
 repo: https://github.com/api-evangelist/northflank
 domain: northflank.com
