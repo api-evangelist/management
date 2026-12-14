@@ -1,7 +1,8 @@
 ---
-title: Google Ships Agent Skills Like Products, And That's The Lifecycle They Need
-link: http://apievangelist.com/2026/10/29/google-ships-agent-skills-like-products-and-thats-the-lifecycle-they-need/
-published: '2026-10-29'
+title: Publish APIs, Set Usage Limits And Build A Developer Portal With Amazon API
+  Gateway
+link: http://apievangelist.com/2026/11/05/publish-apis-set-usage-limits-and-build-a-developer-portal-with-amazon-api-gateway/
+published: '2026-11-05'
 provider: api-evangelist
 repo: https://github.com/api-evangelist/api-evangelist
 domain: apievangelist.com
